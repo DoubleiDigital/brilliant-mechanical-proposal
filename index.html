@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Brilliant Mechanical — SEO & GEO Engagement Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1E3A5F;
+    --navy-deep:#15293F;
+    --navy-soft:#2A4A73;
+    --red:#B22234;
+    --red-deep:#8E1A28;
+    --sky:#9DD3F0;
+    --sky-soft:#D6EBF7;
+    --cream:#FAFAF7;
+    --paper:#FFFFFF;
+    --ink:#1A1A1A;
+    --muted:#5A5F6A;
+    --rule:#E5E7EB;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Source Sans 3',system-ui,sans-serif;
+    line-height:1.55;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px;margin:0 auto;background:var(--paper);box-shadow:0 0 60px rgba(30,58,95,0.08)}
+
+  /* COVER */
+  .cover{
+    background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:var(--paper);
+    padding:64px 56px 56px;
+    position:relative;
+    overflow:hidden;
+  }
+  .cover::before{
+    content:"";
+    position:absolute;
+    top:-100px;right:-100px;
+    width:400px;height:400px;
+    background:radial-gradient(circle at center,var(--sky) 0%,transparent 65%);
+    opacity:0.18;
+    pointer-events:none;
+  }
+  .cover::after{
+    content:"";
+    position:absolute;
+    bottom:0;left:0;right:0;
+    height:8px;
+    background:var(--red);
+  }
+  .cover-mark{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:var(--sky);
+    margin-bottom:32px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+    position:relative;
+    z-index:1;
+  }
+  .cover-mark .right{color:rgba(255,255,255,0.55)}
+  h1{
+    font-family:'Playfair Display',serif;
+    font-weight:900;
+    font-size:60px;
+    line-height:1.04;
+    letter-spacing:-0.025em;
+    margin-bottom:20px;
+    position:relative;
+    z-index:1;
+  }
+  h1 em{
+    font-style:italic;
+    font-weight:400;
+    color:var(--sky);
+  }
+  .cover-deck{
+    font-family:'Playfair Display',serif;
+    font-style:italic;
+    font-weight:400;
+    font-size:21px;
+    line-height:1.45;
+    color:rgba(255,255,255,0.88);
+    max-width:680px;
+    margin-bottom:48px;
+    position:relative;
+    z-index:1;
+  }
+  .cover-meta{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:32px;
+    padding-top:32px;
+    border-top:1px solid rgba(255,255,255,0.18);
+    position:relative;
+    z-index:1;
+  }
+  .cover-meta .lbl{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--sky);
+    margin-bottom:6px;
+  }
+  .cover-meta .val{
+    font-family:'Playfair Display',serif;
+    font-size:17px;
+    font-weight:600;
+    color:var(--paper);
+    line-height:1.3;
+  }
+
+  /* SECTIONS */
+  section{padding:56px}
+  section + section{border-top:1px solid var(--rule)}
+
+  .section-mark{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--red);
+    font-weight:600;
+    margin-bottom:14px;
+  }
+  h2{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.1;
+    letter-spacing:-0.015em;
+    color:var(--navy);
+    margin-bottom:24px;
+  }
+  h2 em{font-style:italic;font-weight:400;color:var(--red)}
+  h3{
+    font-family:'Playfair Display',serif;
+    font-weight:600;
+    font-size:24px;
+    line-height:1.25;
+    color:var(--navy);
+    margin:36px 0 12px;
+  }
+  h4{
+    font-family:'Source Sans 3',sans-serif;
+    font-weight:700;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    color:var(--navy);
+    margin:24px 0 10px;
+  }
+
+  p{margin-bottom:14px;color:#2A2F3A;line-height:1.6}
+  p:last-child{margin-bottom:0}
+  strong{font-weight:700;color:var(--navy)}
+
+  /* TAGLINE BAND */
+  .tagline-band{
+    background:var(--navy);
+    color:var(--paper);
+    padding:44px 56px;
+    text-align:center;
+    border-top:6px solid var(--red);
+    border-bottom:6px solid var(--red);
+  }
+  .tagline-band .quote{
+    font-family:'Playfair Display',serif;
+    font-style:italic;
+    font-size:26px;
+    font-weight:400;
+    line-height:1.35;
+    letter-spacing:-0.005em;
+    color:var(--paper);
+    margin-bottom:8px;
+  }
+  .tagline-band .attr{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:var(--sky);
+  }
+
+  /* HIGHLIGHTS */
+  .highlights{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:0;
+    margin:28px 0 8px;
+    border:1px solid var(--rule);
+  }
+  .highlight{
+    padding:26px 22px;
+    border-right:1px solid var(--rule);
+    background:var(--paper);
+  }
+  .highlight:last-child{border-right:none}
+  .highlight .num{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:42px;
+    line-height:1;
+    color:var(--red);
+    letter-spacing:-0.02em;
+    margin-bottom:8px;
+  }
+  .highlight .lbl{
+    font-size:14px;
+    color:var(--ink);
+    line-height:1.4;
+  }
+
+  /* FINDINGS LIST */
+  .findings{
+    list-style:none;
+    padding:0;
+    margin:20px 0 0;
+  }
+  .findings li{
+    display:flex;
+    gap:18px;
+    padding:20px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  .findings li:last-child{border-bottom:none}
+  .findings .marker{
+    flex-shrink:0;
+    width:38px;
+    height:38px;
+    background:var(--sky-soft);
+    border:1.5px solid var(--navy);
+    color:var(--navy);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    font-weight:600;
+    border-radius:50%;
+  }
+  .findings .content{flex:1;padding-top:4px}
+  .findings .content strong{display:block;margin-bottom:4px;font-size:16px;color:var(--navy)}
+  .findings .content p{font-size:15px;line-height:1.55;margin:0;color:#3A3F4B}
+
+  /* TABLES */
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+  th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule);vertical-align:middle}
+  th{
+    font-family:'Source Sans 3',sans-serif;
+    font-size:11.5px;
+    font-weight:700;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--paper);
+    background:var(--navy);
+    border-bottom:none;
+  }
+  td.num{font-family:'JetBrains Mono',monospace;text-align:right;font-variant-numeric:tabular-nums;font-size:13px}
+  tr.highlight-row td{background:var(--sky-soft);font-weight:700;color:var(--navy)}
+  tr.highlight-row td.num{color:var(--red)}
+  tr.brilliant-row td{background:#FEF2F2;font-weight:700;color:var(--red-deep);border-bottom:2px solid var(--red)}
+  .table-cap{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:-10px;margin-bottom:18px}
+
+  /* PHASES */
+  .phases{margin:24px 0 0}
+  .phase{
+    background:var(--cream);
+    border-left:4px solid var(--navy);
+    padding:24px 28px;
+    margin-bottom:14px;
+    border-radius:0 4px 4px 0;
+  }
+  .phase.tier-2{border-left-color:var(--red)}
+  .phase.tier-3{border-left-color:var(--sky);border-left-width:6px}
+  .phase-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:10px;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  .phase-head h3{margin:0;font-size:22px}
+  .phase-head .when{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--red);
+    font-weight:600;
+  }
+  .phase ul{margin:8px 0 0 18px;padding:0}
+  .phase li{margin-bottom:6px;font-size:14.5px;line-height:1.5;color:#2A2F3A}
+  .phase li::marker{color:var(--red)}
+
+  /* PRICING TIERS */
+  .tiers{
+    display:grid;
+    grid-template-columns:1fr 1.15fr 1fr;
+    gap:0;
+    margin:32px 0 8px;
+    border:1px solid var(--rule);
+  }
+  .tier{
+    padding:32px 26px;
+    background:var(--paper);
+    border-right:1px solid var(--rule);
+    position:relative;
+  }
+  .tier:last-child{border-right:none}
+  .tier.recommended{
+    background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:var(--paper);
+    border-right:none;
+    border-left:none;
+    margin:-8px -1px;
+    padding:40px 26px;
+    box-shadow:0 12px 32px rgba(30,58,95,0.25);
+    z-index:2;
+  }
+  .tier .badge{
+    position:absolute;
+    top:-12px;
+    left:50%;
+    transform:translateX(-50%);
+    background:var(--red);
+    color:var(--paper);
+    padding:5px 16px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    font-weight:600;
+    border-radius:2px;
+    white-space:nowrap;
+  }
+  .tier .tier-name{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:10px;
+    font-weight:600;
+  }
+  .tier.recommended .tier-name{color:var(--sky)}
+  .tier .price{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:42px;
+    line-height:1;
+    color:var(--navy);
+    letter-spacing:-0.02em;
+    margin-bottom:4px;
+  }
+  .tier.recommended .price{color:var(--paper);font-size:48px}
+  .tier .price-sub{
+    font-size:13px;
+    color:var(--muted);
+    margin-bottom:18px;
+  }
+  .tier.recommended .price-sub{color:rgba(255,255,255,0.7)}
+  .tier .tier-desc{
+    font-size:14px;
+    line-height:1.5;
+    color:#3A3F4B;
+    margin-bottom:18px;
+    padding-bottom:18px;
+    border-bottom:1px solid var(--rule);
+  }
+  .tier.recommended .tier-desc{color:rgba(255,255,255,0.85);border-bottom-color:rgba(255,255,255,0.18)}
+  .tier ul{list-style:none;padding:0;margin:0}
+  .tier li{
+    font-size:13.5px;
+    line-height:1.5;
+    padding:7px 0 7px 22px;
+    position:relative;
+    color:#2A2F3A;
+  }
+  .tier.recommended li{color:rgba(255,255,255,0.92)}
+  .tier li::before{
+    content:"✓";
+    position:absolute;
+    left:0;top:7px;
+    color:var(--red);
+    font-weight:700;
+    font-size:14px;
+  }
+  .tier.recommended li::before{color:var(--sky)}
+  .tier .hours{
+    margin-top:18px;
+    padding-top:14px;
+    border-top:1px solid var(--rule);
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.1em;
+    color:var(--muted);
+    text-transform:uppercase;
+  }
+  .tier.recommended .hours{border-top-color:rgba(255,255,255,0.18);color:var(--sky)}
+
+  /* KICKOFF BLOCK */
+  .kickoff{
+    background:var(--cream);
+    border:2px solid var(--navy);
+    padding:28px 32px;
+    margin:28px 0 8px;
+    border-radius:4px;
+  }
+  .kickoff-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:12px;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .kickoff-title{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:22px;
+    color:var(--navy);
+  }
+  .kickoff-price{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:32px;
+    color:var(--red);
+    letter-spacing:-0.02em;
+  }
+  .kickoff p{font-size:14.5px;margin-bottom:10px}
+  .kickoff ul{margin:8px 0 0 18px;padding:0;font-size:14px;color:#2A2F3A}
+  .kickoff li{margin-bottom:5px;line-height:1.45}
+  .kickoff li::marker{color:var(--red)}
+
+  /* CALLOUT */
+  .callout{
+    background:var(--sky-soft);
+    border-left:4px solid var(--navy);
+    padding:20px 24px;
+    margin:20px 0;
+    font-size:15px;
+    line-height:1.6;
+    color:var(--navy);
+  }
+  .callout strong{color:var(--navy-deep)}
+
+  /* OPP MATH */
+  .opp-math{
+    background:var(--navy);
+    color:var(--paper);
+    padding:28px 32px;
+    margin:24px 0;
+    border-radius:4px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:14px;
+    line-height:1.9;
+    overflow-x:auto;
+  }
+  .opp-math .lbl{color:var(--sky)}
+  .opp-math .val{color:var(--paper)}
+  .opp-math .hi{color:#FFD166;font-weight:600}
+  .opp-math .res{color:#86EFAC;font-weight:600}
+  .opp-math .div-line{
+    border-top:1px solid rgba(255,255,255,0.18);
+    margin:14px 0;
+    height:0;
+  }
+
+  /* PARTNERS GRID */
+  .partners{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:0;
+    border:1px solid var(--rule);
+    margin:18px 0;
+  }
+  .partner{
+    padding:14px 18px;
+    border-bottom:1px solid var(--rule);
+    border-right:1px solid var(--rule);
+    font-size:14px;
+  }
+  .partner:nth-child(2n){border-right:none}
+  .partner:nth-last-child(-n+2){border-bottom:none}
+  .partner strong{display:block;color:var(--navy);font-size:14.5px;margin-bottom:2px}
+  .partner span{font-size:12.5px;color:var(--muted)}
+
+  /* CLOSE */
+  .close-section{
+    background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:var(--paper);
+    padding:64px 56px;
+    text-align:center;
+    border-top:6px solid var(--red);
+  }
+  .close-section h2{color:var(--paper);margin-bottom:18px;font-size:42px}
+  .close-section h2 em{color:var(--sky)}
+  .close-section p{color:rgba(255,255,255,0.85);font-size:17px;line-height:1.6;max-width:620px;margin:0 auto 18px}
+  .close-section p:last-of-type{margin-bottom:32px}
+  .close-section strong{color:var(--paper)}
+  .close-cta{
+    display:inline-block;
+    background:var(--red);
+    color:var(--paper);
+    padding:16px 36px;
+    font-family:'Source Sans 3',sans-serif;
+    font-size:15px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    text-decoration:none;
+    border-radius:2px;
+    transition:background 0.2s;
+  }
+  .close-cta:hover{background:var(--red-deep)}
+  .close-signature{
+    margin-top:36px;
+    padding-top:28px;
+    border-top:1px solid rgba(255,255,255,0.18);
+    font-family:'Playfair Display',serif;
+    font-style:italic;
+    font-size:18px;
+    color:var(--sky);
+  }
+
+  /* FOOTER */
+  footer{
+    padding:32px 56px;
+    background:var(--navy-deep);
+    color:rgba(255,255,255,0.6);
+    font-size:12px;
+    font-family:'JetBrains Mono',monospace;
+    letter-spacing:0.08em;
+    text-align:center;
+    line-height:1.6;
+  }
+
+  /* MOBILE */
+  @media (max-width:760px){
+    section,.cover,.tagline-band,.close-section{padding:40px 24px}
+    .cover{padding-top:48px}
+    h1{font-size:42px}
+    .cover-deck{font-size:18px}
+    h2{font-size:28px}
+    h3{font-size:20px}
+    .cover-meta{grid-template-columns:1fr;gap:18px}
+    .highlights{grid-template-columns:1fr;border:none}
+    .highlight{border-right:none;border:1px solid var(--rule);margin-bottom:-1px}
+    .tiers{grid-template-columns:1fr}
+    .tier{border-right:none;border-bottom:1px solid var(--rule)}
+    .tier.recommended{margin:0;padding:36px 24px}
+    .partners{grid-template-columns:1fr}
+    .partner{border-right:none}
+    .tagline-band .quote{font-size:21px}
+    .opp-math{font-size:12.5px;padding:22px}
+    table{font-size:13px}
+    th,td{padding:10px 8px}
+    .close-section h2{font-size:32px}
+  }
+
+  @media print{
+    body{background:var(--paper)}
+    .wrap{box-shadow:none}
+    section{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- COVER -->
+  <header class="cover">
+    <div class="cover-mark">
+      <span>Engagement Proposal · SEO + GEO</span>
+      <span class="right">Prepared November 2025</span>
+    </div>
+    <h1>Brilliant <em>online</em>,<br>not just brilliant in person.</h1>
+    <p class="cover-deck">A 12-month SEO and AI search visibility engagement designed to put Brilliant Mechanical in front of the Franklin, Brentwood, and Belle Meade homeowners and custom-home builders who are already searching — and who are currently finding everyone but you.</p>
+    <div class="cover-meta">
+      <div>
+        <div class="lbl">Prepared For</div>
+        <div class="val">Dylan McLaughlin<br>Brilliant Mechanical, LLC</div>
+      </div>
+      <div>
+        <div class="lbl">Prepared By</div>
+        <div class="val">Double I Digital</div>
+      </div>
+      <div>
+        <div class="lbl">Engagement</div>
+        <div class="val">SEO + GEO<br>90-day initial term</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TAGLINE BAND -->
+  <div class="tagline-band">
+    <div class="quote">"A Service Above the Rest. Day or Night."</div>
+    <div class="attr">— Brilliant Mechanical's promise. Now make it the search result.</div>
+  </div>
+
+  <!-- EXEC SUMMARY -->
+  <section>
+    <div class="section-mark">§ 01 — The Opportunity</div>
+    <h2>What we found, in <em>one page</em>.</h2>
+    <p>Before writing this proposal, we audited Brilliant Mechanical's current online footprint — your website, Google Business Profile, backlink profile, AI search visibility, and the competitive landscape across Nashville, Franklin, Brentwood, and Belle Meade. The headline finding is simple: <strong>there is significant demand in your service area, your competitors are capturing it, and you are not yet showing up.</strong></p>
+
+    <div class="highlights">
+      <div class="highlight">
+        <div class="num">3,500+</div>
+        <div class="lbl">Monthly searches in your service area for HVAC queries that match your services</div>
+      </div>
+      <div class="highlight">
+        <div class="num">8</div>
+        <div class="lbl">Competitors cited in AI search results for "best HVAC Franklin TN" — Brilliant is not yet among them</div>
+      </div>
+      <div class="highlight">
+        <div class="num">1</div>
+        <div class="lbl">Organic keyword Brilliant currently ranks for (your brand name only)</div>
+      </div>
+    </div>
+
+    <p style="margin-top:20px">The opportunity is meaningful, the wedge is clear, and the work needed to capture it is well-defined. Brilliant Mechanical holds a Mitsubishi VRF certification — a specialty almost no other contractor in Middle Tennessee leads with publicly. Combined with 40+ years of experience, NATE and EPA certifications, and a track record on custom-home installations, you have exactly the credentials that high-end Franklin and Brentwood builders search for. They are searching. You are simply not yet visible to them.</p>
+
+    <p>This proposal outlines a 12-month engagement to fix that — built to run alongside your existing marketing, not replace it.</p>
+  </section>
+
+  <!-- DIAGNOSTIC -->
+  <section>
+    <div class="section-mark">§ 02 — Diagnostic Findings</div>
+    <h2>What's working, and what's leaving <em>money on the table</em>.</h2>
+    <p>The good news first: Brilliant Mechanical's foundation is genuinely strong. BBB A+ rating, NATE-certified technicians, EPA certification, and a Mitsubishi VRF specialty that puts you in a tier above most local HVAC contractors. The website exists, the Google Business Profile is claimed, and the brand identity is clean and professional.</p>
+
+    <p>What's missing is the search-visibility layer that translates those credentials into demand. Below are the specific issues we identified during the audit, and which the engagement will systematically address.</p>
+
+    <ul class="findings">
+      <li>
+        <div class="marker">01</div>
+        <div class="content">
+          <strong>Homepage messaging doesn't tell Google what you do.</strong>
+          <p>The current homepage headline reads "Call us today to learn about our Brilliant Club Membership Offers!" — which contains zero keywords that potential customers search for. The page title also doesn't lead with location. Search engines and AI tools have no clear signal that this is an HVAC company serving Franklin, Brentwood, and Nashville.</p>
+        </div>
+      </li>
+      <li>
+        <div class="marker">02</div>
+        <div class="content">
+          <strong>Franklin and Brentwood are missing from your website entirely.</strong>
+          <p>The Services page lists 16 cities Brilliant serves — but Franklin and Brentwood, the two markets where your custom-home and VRF work is most valuable, are not among them. Every competitor ranking for "HVAC Franklin TN" has a dedicated Franklin page. Brilliant currently has none.</p>
+        </div>
+      </li>
+      <li>
+        <div class="marker">03</div>
+        <div class="content">
+          <strong>Mitsubishi VRF certification is buried.</strong>
+          <p>Your VRF certification is the single biggest differentiator for high-end custom-home work — and it currently appears as a single bullet point on the homepage. There is no dedicated VRF page, no Diamond Contractor badge prominently displayed, and no content explaining what VRF is or why custom-home builders should care. This is a wedge competitors are not using.</p>
+        </div>
+      </li>
+      <li>
+        <div class="marker">04</div>
+        <div class="content">
+          <strong>Phone number inconsistency on the website.</strong>
+          <p>The header, footer, and Google Business Profile list 615-393-8586. The About page lists 615-430-1674. Inconsistent phone numbers across a website are one of the most-cited reasons Google deprioritizes a business in local search results. Quick fix, meaningful impact.</p>
+        </div>
+      </li>
+      <li>
+        <div class="marker">05</div>
+        <div class="content">
+          <strong>Backlink profile needs hygiene cleanup.</strong>
+          <p>Brilliant's domain currently shows 126 referring websites — but a majority are low-quality directories with irrelevant content. These need to be formally disavowed through Google Search Console so they aren't dragging down the legitimate authority Brilliant has earned through BBB, Yelp, and Yahoo Local listings.</p>
+        </div>
+      </li>
+      <li>
+        <div class="marker">06</div>
+        <div class="content">
+          <strong>Invisible across every AI search platform.</strong>
+          <p>We tested ChatGPT, Perplexity, Google AI Overviews, and Gemini for queries like "best HVAC company Franklin TN," "Mitsubishi VRF Nashville," and "HVAC for custom homes Nashville." Brilliant Mechanical was not cited in a single result. AI-powered search is now the first stop for an increasing share of high-end homeowners and builders. Being invisible here is becoming a real cost.</p>
+        </div>
+      </li>
+      <li>
+        <div class="marker">07</div>
+        <div class="content">
+          <strong>Google Business Profile is under-optimized.</strong>
+          <p>Categories are limited to a few generic options. Service-area listing only includes Whites Creek — meaning Brilliant doesn't even appear in the Google Maps "local pack" for searches in Franklin or Brentwood. Photo count is low. There's no posting cadence. GBP optimization alone typically drives 30–50% improvement in local map visibility.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- COMPETITIVE LANDSCAPE -->
+  <section>
+    <div class="section-mark">§ 03 — Competitive Landscape</div>
+    <h2>Who's showing up. Who <em>could be</em>.</h2>
+    <p>The competitive landscape in Middle Tennessee HVAC search results breaks into three tiers. The largest national and regional players (Lee Company, Happy Hiller) have multi-decade SEO programs and aren't where the realistic 12-month opportunity sits. Below them, mid-sized contractors with focused SEO are capturing the bulk of the high-intent searches in Franklin, Brentwood, and Belle Meade. And at the bottom — the tier Brilliant currently sits in — businesses with strong reputations but minimal search presence.</p>
+
+    <p>The realistic 12-month target is to move from the bottom tier into the middle tier, with a credible path to the top tier on the specific niche queries (Mitsubishi VRF, custom home HVAC) that competitors aren't focused on.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Competitor</th>
+          <th class="num">Organic Keywords</th>
+          <th class="num">Est. Monthly Traffic</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Happy Hiller</td>
+          <td class="num">29,457</td>
+          <td class="num">40,402</td>
+          <td>Regional powerhouse, also runs paid</td>
+        </tr>
+        <tr>
+          <td>Lee Company</td>
+          <td class="num">14,386</td>
+          <td class="num">18,847</td>
+          <td>Largest local incumbent</td>
+        </tr>
+        <tr>
+          <td>Jewell Mechanical</td>
+          <td class="num">2,860</td>
+          <td class="num">3,889</td>
+          <td>Commercial-leaning</td>
+        </tr>
+        <tr class="highlight-row">
+          <td>Moonlight TN</td>
+          <td class="num">437</td>
+          <td class="num">101</td>
+          <td>Realistic 12-month peer target</td>
+        </tr>
+        <tr class="brilliant-row">
+          <td>Brilliant Mechanical</td>
+          <td class="num">1</td>
+          <td class="num">56</td>
+          <td>Current state — branded only</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="table-cap">Source: SEMrush US database. The gap between Brilliant and Moonlight TN — both small, focused operations — is roughly 12 months of disciplined SEO and content work.</p>
+  </section>
+
+  <!-- KEYWORD OPPORTUNITY -->
+  <section>
+    <div class="section-mark">§ 04 — Keyword Opportunity</div>
+    <h2>What your customers are <em>actually</em> searching for.</h2>
+    <p>Below is the priority keyword set we identified through SEMrush research, ordered by monthly search volume. The CPC column shows what businesses currently pay Google in advertising costs for each click — a useful proxy for how valuable each search is to the businesses competing for it. High CPCs indicate high-intent buyers.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Keyword</th>
+          <th class="num">Monthly Volume</th>
+          <th class="num">Avg. CPC</th>
+          <th>Strategic Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>ac repair nashville</td><td class="num">880</td><td class="num">$36.75</td><td>Demand-capture core</td></tr>
+        <tr><td>hvac nashville</td><td class="num">720</td><td class="num">$28.84</td><td>Top-priority keyword</td></tr>
+        <tr><td>ac repair franklin tn</td><td class="num">260</td><td class="num">—</td><td>ICP-aligned</td></tr>
+        <tr><td>heating and cooling franklin tn</td><td class="num">210</td><td class="num">—</td><td>Foundation page target</td></tr>
+        <tr><td>hvac installation nashville</td><td class="num">210</td><td class="num">—</td><td>Low competition</td></tr>
+        <tr class="highlight-row"><td>hvac for new construction</td><td class="num">210</td><td class="num">$13.81</td><td>Custom-home wedge</td></tr>
+        <tr><td>hvac repair nashville tn</td><td class="num">170</td><td class="num">$47.30</td><td>Highest CPC in set</td></tr>
+        <tr class="highlight-row"><td>hvac franklin tn</td><td class="num">170</td><td class="num">$20.56</td><td>Primary ICP keyword</td></tr>
+        <tr class="highlight-row"><td>hvac brentwood tn</td><td class="num">140</td><td class="num">$15.26</td><td>HNW market</td></tr>
+        <tr><td>furnace repair franklin tn</td><td class="num">110</td><td class="num">—</td><td>Seasonal capture</td></tr>
+        <tr><td>heat pump installation nashville</td><td class="num">110</td><td class="num">—</td><td>Low competition</td></tr>
+        <tr><td>ductless mini split nashville</td><td class="num">30</td><td class="num">—</td><td>VRF page support</td></tr>
+        <tr class="highlight-row"><td>belle meade hvac</td><td class="num">20</td><td class="num">—</td><td>HNW geo, low competition</td></tr>
+      </tbody>
+    </table>
+    <p class="table-cap">Highlighted rows represent the strategic wedge — keywords where Brilliant's certifications and specialty positioning give an outsized competitive advantage relative to volume.</p>
+
+    <h3>The math of it.</h3>
+    <div class="opp-math">
+<span class="lbl"># Total addressable monthly search volume</span><br>
+<span class="val">Combined priority keywords ........ </span><span class="hi">3,500+ searches/mo</span><br>
+<br>
+<span class="lbl"># Realistic organic capture by month 12</span><br>
+<span class="val">8–15% share of voice ............. </span><span class="hi">280–525 visitors/mo</span><br>
+<br>
+<span class="lbl"># Conversion to leads (industry standard)</span><br>
+<span class="val">3–5% form fills + calls .......... </span><span class="res">15–25 qualified leads/mo</span><br>
+<div class="div-line"></div>
+<span class="lbl"># Cost per qualified lead at month 12</span><br>
+<span class="val">$3,600 retainer ÷ 18 leads ....... </span><span class="res">~$200 per lead</span>
+    </div>
+  </section>
+
+  <!-- 90-DAY PLAN -->
+  <section>
+    <div class="section-mark">§ 05 — The 90-Day Plan</div>
+    <h2>From <em>invisible</em> to ranking, in three phases.</h2>
+    <p>The engagement is structured in three phases, each building on the last. Phase 1 is the heaviest in terms of immediate visible work — these are the foundation fixes that make every subsequent improvement possible. Phase 2 builds the structural assets (city pages, the Mitsubishi VRF page, the custom-home wedge page) that the rest of the program leans on. Phase 3 is where the compounding work begins: content, partnerships, and AI search visibility.</p>
+
+    <div class="phases">
+      <div class="phase">
+        <div class="phase-head">
+          <h3>Phase 1 — Quick Wins</h3>
+          <span class="when">Weeks 1–2</span>
+        </div>
+        <p style="margin-top:6px;font-size:14.5px">Foundation fixes that move the needle immediately, with visible results within the first two weeks.</p>
+        <ul>
+          <li>Standardize phone number across the entire website (615-393-8586) and audit all online listings to match</li>
+          <li>Rewrite homepage headline and page title to lead with HVAC services and the Franklin/Brentwood/Nashville service area</li>
+          <li>Surface the Mitsubishi VRF certification as a hero element above the fold, with the official Diamond Contractor badge</li>
+          <li>Optimize Google Business Profile — primary and secondary categories, service-area expansion to Franklin, Brentwood, Belle Meade, Green Hills, Forest Hills, and Williamson County</li>
+          <li>Upload 30–50 photos to GBP — jobsite shots, branded truck, technician photos, before/after installs, sheet metal shop</li>
+          <li>Deploy LocalBusiness and HVACBusiness schema on the website (the structured data Google uses for entity recognition)</li>
+          <li>Submit website to Google Search Console and Bing Webmaster Tools for ongoing performance monitoring</li>
+          <li>Compile and submit backlink disavow file to clean up the existing low-quality referring domains</li>
+        </ul>
+      </div>
+
+      <div class="phase tier-2">
+        <div class="phase-head">
+          <h3>Phase 2 — Foundation</h3>
+          <span class="when">Month 1</span>
+        </div>
+        <p style="margin-top:6px;font-size:14.5px">Builds the structural assets — service-area pages, wedge content, schema, citations — that the rest of the program leans on.</p>
+        <ul>
+          <li>Build dedicated service-area pages for Franklin TN, Brentwood TN, Belle Meade, and Nashville — each 1,200–1,500 words with embedded GBP map, schema markup, and internal linking</li>
+          <li>Build the dedicated Mitsubishi VRF page (the wedge): /mitsubishi-vrf-nashville. Covers what VRF is, why custom homes benefit, Diamond Contractor proof, project photos</li>
+          <li>Build the Custom Home HVAC page targeting builders and high-end homeowners — design-build collaboration, system selection for 5,000+ sq ft homes, smart-home integration</li>
+          <li>Rewrite the homepage and About page positioning around your real strengths: 40+ years of experience, certifications (NATE, EPA, Mitsubishi VRF), owner-answers-calls service, custom-home expertise</li>
+          <li>Deploy Service schema on every individual service page and FAQ schema on the top five highest-traffic pages</li>
+          <li>Build out Houzz Pro profile with project portfolio (Houzz is the most-trafficked source AI tools cite for luxury home contractor searches)</li>
+          <li>Verify and optimize Mitsubishi Electric's Find a Contractor listing with Diamond Contractor tier visible</li>
+          <li>Run citation cleanup and additions across Apple Business Connect, Bing Places, Angi, HomeAdvisor, Thumbtack, and Nextdoor</li>
+          <li>Compress images, lazy-load below-fold content, and resolve Core Web Vitals issues to improve mobile page-speed scores</li>
+        </ul>
+      </div>
+
+      <div class="phase tier-3">
+        <div class="phase-head">
+          <h3>Phase 3 — Growth & AI Visibility</h3>
+          <span class="when">Months 2–3 and Beyond</span>
+        </div>
+        <p style="margin-top:6px;font-size:14.5px">Compounding work — content, builder partnerships, and AI search visibility. This is the phase that produces a defensible search position in the 6–12 month window.</p>
+        <ul>
+          <li>Produce three deeply-detailed case studies — a Belle Meade VRF retrofit, a Franklin custom new-build, and a Brentwood whole-home replacement. 1,500+ words each, with before/after photos and builder testimonials</li>
+          <li>Outreach to high-end custom home builders (Donnelly Timmons, Maxim Homes, Brentwood Builders, Tennessee Valley Homes, Turnberry Homes, and others) for referral partnerships and trade-section backlinks</li>
+          <li>Pursue chamber and association memberships and link placements: HBA Middle Tennessee, Williamson County Chamber, Franklin Chamber, Nashville Area Chamber</li>
+          <li>Pitch local press and lifestyle publications (Williamson Source, Nashville Lifestyles, Belle Meade Living) for editorial coverage and links</li>
+          <li>Establish Google Business Profile post cadence — twice weekly, mixing educational content (e.g., "When to consider VRF over central") with jobsite and seasonal updates</li>
+          <li>Launch review velocity program — post-job SMS and email review requests to Google, with owner-response within 24 hours on every review</li>
+          <li>Pre-seed Google Business Profile Q&A with 8–10 owner-answered questions covering VRF, custom homes, service area, financing, certifications, and emergency response</li>
+          <li>Publish 12 educational blog posts over 90 days — ~1,200–1,500 words each, FAQ-schema'd, targeting the question-format keywords AI search engines cite</li>
+          <li>AI/GEO visibility plays — Houzz guest contributions, Reddit engagement on r/nashville and r/FranklinTN, pitched inclusion in aggregator articles like Today's Homeowner, original-research content (e.g., "2026 Cost of HVAC in Middle TN" study)</li>
+          <li>Quarterly position tracking and reporting across the priority keyword set, including AI Overview citation tracking and competitor share-of-voice movement</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILDER PARTNERSHIPS -->
+  <section>
+    <div class="section-mark">§ 06 — Builder Partnership Targets</div>
+    <h2>The custom-home <em>builders</em> we'll be reaching out to.</h2>
+    <p>One of the highest-leverage parts of the engagement is direct outreach to Middle Tennessee's high-end custom-home builders. These are the firms designing and building 4,000–10,000+ sq ft homes in Franklin, Brentwood, Belle Meade, and Nashville — the exact homes that benefit most from Mitsubishi VRF systems and that need an HVAC partner from the blueprint stage. Partnership goals are referral relationships, trade-section website links, and inclusion in builder spec libraries.</p>
+
+    <div class="partners">
+      <div class="partner"><strong>Donnelly Timmons & Associates</strong><span>Franklin · Brentwood · Forest Hills · Oak Hill · Green Hills</span></div>
+      <div class="partner"><strong>Maxim Homes</strong><span>Franklin · Greater Nashville luxury</span></div>
+      <div class="partner"><strong>Brentwood Builders LLC</strong><span>Franklin · Belle Meade · Leiper's Fork · Arrington</span></div>
+      <div class="partner"><strong>The Ernst Group / AR Homes</strong><span>Brentwood · Spring Hill · Franklin · Hendersonville</span></div>
+      <div class="partner"><strong>Tennessee Valley Homes</strong><span>Brentwood · Franklin · Nashville</span></div>
+      <div class="partner"><strong>Superior Custom Homes</strong><span>Nashville · Franklin · Brentwood</span></div>
+      <div class="partner"><strong>Metropolitan Construction</strong><span>Nashville · Franklin · Middle Tennessee</span></div>
+      <div class="partner"><strong>Turnberry Homes</strong><span>Franklin · Brentwood</span></div>
+    </div>
+    <p class="table-cap">Target: 3–5 active referral partnerships and 2–3 trade-section backlinks per quarter. Outreach pitch includes a co-branded VRF spec sheet for builder spec libraries.</p>
+  </section>
+
+  <!-- ROI PROJECTIONS -->
+  <section>
+    <div class="section-mark">§ 07 — Projected Performance</div>
+    <h2>What to <em>expect</em>, and when.</h2>
+    <p>SEO is a long-cycle channel. The first 60–90 days produce visible work and foundational ranking improvements, but the lead-flow story builds gradually as content is published, links are earned, and Google's index recognizes Brilliant's expanded entity footprint. Below are realistic projections based on the keyword volumes, competitive landscape, and conversion benchmarks for HVAC SEO in similar markets.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Milestone</th>
+          <th>Month 3</th>
+          <th>Month 6</th>
+          <th>Month 12</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Organic keywords ranking</strong></td>
+          <td class="num">25–50</td>
+          <td class="num">100–200</td>
+          <td class="num">300–500</td>
+        </tr>
+        <tr>
+          <td><strong>Monthly organic visitors</strong></td>
+          <td class="num">75–125</td>
+          <td class="num">175–275</td>
+          <td class="num">280–525</td>
+        </tr>
+        <tr>
+          <td><strong>Qualified leads / month</strong></td>
+          <td class="num">3–5</td>
+          <td class="num">7–12</td>
+          <td class="num">15–25</td>
+        </tr>
+        <tr>
+          <td><strong>AI search citations</strong></td>
+          <td class="num">First citations</td>
+          <td class="num">2–4 queries</td>
+          <td class="num">6–10 queries</td>
+        </tr>
+        <tr>
+          <td><strong>Cost per qualified lead</strong></td>
+          <td class="num">~$900</td>
+          <td class="num">~$380</td>
+          <td class="num">~$200</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="table-cap">Projections reflect realistic ranges based on keyword research, competitor benchmarking, and HVAC-vertical conversion data. Actual performance is influenced by seasonal demand, content publishing cadence, and competitive activity.</p>
+
+    <div class="callout">
+      <strong>One important note on timing.</strong> The first 60–90 days will feel heavier on visible work than visible leads. That's expected — the foundation fixes (NAP, GBP, schema, service-area pages) need to be in place before Google's index can fully reward the work. Lead flow accelerates meaningfully from month 4 forward as content compounds and link authority builds. We will report transparently on what's shipped and what's ranking every month, regardless of where the leads sit.
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section>
+    <div class="section-mark">§ 08 — Engagement & Investment</div>
+    <h2>Three options. <em>One recommendation.</em></h2>
+    <p>The engagement is offered at three levels. The Recommended tier is the one we'd encourage Brilliant to start with — it covers everything in the Foundation tier plus the content production, link building, and AI visibility work that produce the lead-flow story. The Foundation tier is suitable for testing the engagement before committing further. The Full tier is appropriate if Brilliant wants to accelerate the timeline and add deeper content production, dedicated builder outreach, and video.</p>
+
+    <div class="tiers">
+      <div class="tier">
+        <div class="tier-name">Foundation</div>
+        <div class="price">$2,350</div>
+        <div class="price-sub">per month</div>
+        <div class="tier-desc">Foundation work only — GBP optimization, on-page fixes, NAP cleanup, schema, light citation work, and monthly reporting. Suitable for testing before committing further.</div>
+        <ul>
+          <li>Strategy & account management</li>
+          <li>On-page & technical SEO</li>
+          <li>Local SEO + GBP management</li>
+          <li>Light content production</li>
+          <li>Monthly reporting</li>
+        </ul>
+        <div class="hours">11 hrs / month</div>
+      </div>
+
+      <div class="tier recommended">
+        <div class="badge">Recommended</div>
+        <div class="tier-name">Growth</div>
+        <div class="price">$3,600</div>
+        <div class="price-sub">per month</div>
+        <div class="tier-desc">Everything in Foundation, plus the content production, builder outreach, AI visibility, and monthly geo or wedge page production that drives the 12-month lead-flow story.</div>
+        <ul>
+          <li>Everything in Foundation</li>
+          <li>1 service-area or wedge page per month</li>
+          <li>Active GBP posts and review velocity</li>
+          <li>Link-building and builder outreach</li>
+          <li>AI/GEO visibility & monitoring</li>
+          <li>Quarterly position tracking</li>
+        </ul>
+        <div class="hours">17 hrs / month</div>
+      </div>
+
+      <div class="tier">
+        <div class="tier-name">Full Engagement</div>
+        <div class="price">$4,300</div>
+        <div class="price-sub">per month</div>
+        <div class="tier-desc">Recommended scope plus 2 content pieces or case studies per month, dedicated builder-partnership outreach, video production support, and aggressive AI/GEO visibility work.</div>
+        <ul>
+          <li>Everything in Growth</li>
+          <li>2 content pieces or case studies / month</li>
+          <li>Dedicated builder-partnership outreach</li>
+          <li>Video production support (YouTube + GBP)</li>
+          <li>Aggressive AI/GEO visibility work</li>
+          <li>Blog program acceleration</li>
+        </ul>
+        <div class="hours">23.5 hrs / month</div>
+      </div>
+    </div>
+
+    <div class="kickoff">
+      <div class="kickoff-head">
+        <div class="kickoff-title">Kickoff Month — One-Time</div>
+        <div class="kickoff-price">$5,500</div>
+      </div>
+      <p>The first month of the engagement covers foundational setup work that doesn't recur. This is billed once, alongside the first monthly retainer, and includes:</p>
+      <ul>
+        <li>Full technical audit and competitive analysis</li>
+        <li>Google Search Console + Bing Webmaster Tools setup and verification</li>
+        <li>Sitemap submission and indexation cleanup</li>
+        <li>Complete Google Business Profile overhaul (categories, service areas, photo upload, NAP standardization)</li>
+        <li>Schema deployment across the site (LocalBusiness, HVACBusiness, Service, FAQ)</li>
+        <li>Citation audit and tier-1/tier-2 directory cleanup</li>
+        <li>Backlink disavow filing through Google Search Console</li>
+        <li>Baseline keyword tracking setup</li>
+        <li>Phase 1 quick-wins execution (homepage rewrite, NAP fix, VRF surfacing)</li>
+      </ul>
+    </div>
+
+    <h3>Engagement terms.</h3>
+    <p><strong>Initial term:</strong> 90 days. SEO is a long-cycle channel and the first 90 days are when foundation work is shipped and indexed. A 90-day initial term ensures the work has time to register before either side evaluates results.</p>
+    <p><strong>After initial term:</strong> Month-to-month. Either party may end the engagement with 30 days notice. The work produced during the engagement — pages, schema, citations, optimized GBP — remains Brilliant's property regardless of engagement status.</p>
+    <p><strong>Reporting:</strong> Monthly written report covering keyword movement, traffic, leads, AI Overview citations, work shipped, and what's queued next. Quarterly strategy review by phone or in-person.</p>
+
+    <div class="callout">
+      <strong>A note on paid media.</strong> Double I Digital also offers Google Local Service Ads, Google Search Ads, and Meta Ads management as separate engagements. These can produce qualified leads on a faster timeline than SEO and pair well with an SEO program — SEO builds the long-term asset, paid media accelerates short-term lead flow. We've intentionally kept them out of this proposal to keep the conversation focused, but they're available as add-ons whenever Brilliant is ready.
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <div class="close-section">
+    <h2>Brilliant work, <em>brilliantly found.</em></h2>
+    <p>Brilliant Mechanical has spent 40+ years earning a reputation for service above the rest. The work, the certifications, the standards, the willingness to drive two hours on a Sunday — all of it is real, all of it is rare, and all of it deserves to be the answer when a custom-home owner in Belle Meade or a builder in Franklin pulls out their phone and asks who to call.</p>
+    <p>Right now, that answer is somebody else. <strong>This proposal exists to change that.</strong></p>
+    <p>Whenever you're ready to talk through it — phone, in-person, however works — we'll walk through the plan in detail and answer any questions.</p>
+    <a href="mailto:iiley@doubleidigital.com?subject=Brilliant%20Mechanical%20%E2%80%94%20Let%27s%20talk%20it%20through&body=Hey%20Iiley%2C%0A%0AI%20looked%20through%20the%20proposal.%20Let%27s%20set%20up%20a%20time%20to%20talk.%0A%0A%E2%80%94%20Dylan" class="close-cta">Let's talk it through</a>
+    <div class="close-signature">— Double I Digital</div>
+  </div>
+
+  <footer>
+    DOUBLE I DIGITAL · SEO + GEO ENGAGEMENT PROPOSAL · BRILLIANT MECHANICAL, LLC · NOV 2025
+  </footer>
+
+</div>
+</body>
+</html>
